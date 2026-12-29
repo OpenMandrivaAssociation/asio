@@ -1,13 +1,13 @@
 %define debug_package %{nil}
 
 Name:		asio
-Version:	1.39.0
+Version:	1.40.0
 Release:	1
 Summary:	Cross-platform C++ library for network programming
 
 Group:		Development/C
 License:	Boost
-Source0:	https://github.com/chriskohlhoff/asio/archive/asio-1-39-0/asio-%{version}.tar.gz
+Source0:	https://github.com/chriskohlhoff/asio/archive/asio-1-40-0/asio-%{version}.tar.gz
 Source100:	%{name}.rpmlintrc
 URL:		https://think-async.com/Asio/
 # Also:
@@ -23,7 +23,7 @@ developers with a consistent asynchronous I/O model using a modern C++
 approach.
 
 %prep
-%autosetup -p1 -n asio-asio-1-39-0
+%autosetup -p1 -n asio-asio-1-40-0
 ./autogen.sh
 
 # Header-only. The default all target also compiles the examples and tests.
